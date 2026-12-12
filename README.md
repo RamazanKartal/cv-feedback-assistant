@@ -31,13 +31,10 @@ Simply paste your CV and the job description, select your preferred AI provider,
 ## Features
 
 ### Multi-LLM Support
-Choose your preferred AI provider for CV analysis:
-
-| Provider | Models Available |
-|----------|-----------------|
-| **OpenAI** | GPT-5 Mini, GPT-5 Nano |
-| **Google Gemini** | Gemini 3 Flash, Gemini 2.5 Flash |
-| **Anthropic Claude** | Claude 4 Sonnet, Claude 3.5 Sonnet, Claude 3.5 Haiku |
+Choose OpenAI, Google Gemini or Anthropic Claude for the analysis; each provider is reached through LangChain with
+your own API key. The selectable models are listed in one place, `LLM_PROVIDERS` in
+[`services/llm_service.py`](services/llm_service.py), so adding or retiring a model is a one-line change there.
+Provider model names change often: check that the IDs there are still offered by the provider before you run it.
 
 ### Core Capabilities
 
@@ -86,7 +83,7 @@ Comprehensive feedback with Quick Verdict, Skills Match table, Missing Keywords,
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/ramazankartal/cv-feedback-assistant.git
+git clone https://github.com/RamazanKartal/cv-feedback-assistant.git
 cd cv-feedback-assistant
 ```
 
